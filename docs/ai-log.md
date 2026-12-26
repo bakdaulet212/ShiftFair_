@@ -1,8 +1,6 @@
 # AI use and key prompts
 
-I used OpenAI ChatGPT as a helper during the ShiftFair project. It helped me choose the project topic, find and fix errors in my Python code, and understand how to upload the files and create the `pa2` tag on GitHub. It also reviewed my work and pointed out what to improve or add in the report.
-
-All final decisions, checks, and submission steps were done by me.
+I used OpenAI ChatGPT with Codex to help select the topic, draft and revise the report, design diagrams, estimate effort and risks, implement the Python prototype and tests, run the synthetic comparison and package the project.
 
 ## Key prompts
 
