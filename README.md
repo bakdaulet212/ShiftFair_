@@ -1,4 +1,4 @@
-# ShiftFair
+# ShiftFair_
 
 ShiftFair schedules campus volunteers for a seven-day event. It first fills as
 many shifts as possible, then balances the workload. Each volunteer can work
@@ -82,7 +82,7 @@ is the original submission. The AI log on `main` summarises the key prompts in E
 The original prompts are in `docs/ai-log.md` inside the preparation bundle at `bc3de32`.
 The files in `evidence/` contain the original measurements. Use a new output directory for each run.
 
-The [preparation history](history/ShiftFair.bundle) contains the seven
+The [preparation history](history/ShiftFair_.bundle) contains the seven
 commits cited in the report. To inspect that history separately, run
 `git clone history/ShiftFair.bundle preparation` and
 `git -C preparation log --oneline pa2`. The bundled tag points to
