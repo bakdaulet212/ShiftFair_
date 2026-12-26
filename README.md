@@ -4,7 +4,7 @@ ShiftFair schedules campus volunteers for a seven-day event. It first fills as
 many shifts as possible, then balances the workload. Each volunteer can work
 one shift per day up to a weekly limit.
 
-[Open the demo in Colab](https://colab.research.google.com/github/bakdaulet212/ShiftFair/blob/main/ShiftFair_Demo.ipynb)
+[Open the demo in Colab](https://colab.research.google.com/github/bakdaulet212/ShiftFair_/blob/pa2/ShiftFair_Demo.ipynb)
 and choose **Runtime → Run all**. The [notebook](ShiftFair_Demo.ipynb)
 contains the Python files, samples, 16 tests and evaluation.
 
@@ -77,12 +77,13 @@ Keep data synthetic. The CLI does not provide access control or encryption.
 
 ## Version history
 
-The [pa2 snapshot](https://github.com/bakdaulet212/ShiftFair/tree/pa2)
-is the original submission. The files in `evidence/` contain the original
-measurements. Use a new output directory for each run.
+The [pa2 snapshot](https://github.com/bakdaulet212/ShiftFair_/tree/pa2)
+is the original submission. The AI log on `main` summarises the key prompts in English.
+The original prompts are in `docs/ai-log.md` inside the preparation bundle at `bc3de32`.
+The files in `evidence/` contain the original measurements. Use a new output directory for each run.
 
 The [preparation history](history/ShiftFair.bundle) contains the seven
 commits cited in the report. To inspect that history separately, run
 `git clone history/ShiftFair.bundle preparation` and
 `git -C preparation log --oneline pa2`. The bundled tag points to
-`bc3de32`. The public submission tag points to `c1fe940`.
+`bc3de32`. The public [submission commit](https://github.com/bakdaulet212/ShiftFair_/commit/19f5d8e01dd2bc033cc391f7efc7f589f342ac8a) is `19f5d8e`.
