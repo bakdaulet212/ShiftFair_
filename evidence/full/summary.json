@@ -1,0 +1,169 @@
+{
+  "status": "COMPLETE",
+  "filled": 38,
+  "gaps": 0,
+  "q": 182,
+  "spread": 1,
+  "loads": {
+    "V01": 5,
+    "V02": 5,
+    "V03": 5,
+    "V04": 5,
+    "V05": 5,
+    "V06": 5,
+    "V07": 4,
+    "V08": 4
+  },
+  "blocks": [
+    {
+      "day": 1,
+      "block": "M",
+      "need": 3,
+      "assigned": [
+        "V01",
+        "V02",
+        "V03"
+      ],
+      "gap": 0
+    },
+    {
+      "day": 1,
+      "block": "A",
+      "need": 2,
+      "assigned": [
+        "V04",
+        "V05"
+      ],
+      "gap": 0
+    },
+    {
+      "day": 2,
+      "block": "M",
+      "need": 3,
+      "assigned": [
+        "V06",
+        "V07",
+        "V08"
+      ],
+      "gap": 0
+    },
+    {
+      "day": 2,
+      "block": "A",
+      "need": 2,
+      "assigned": [
+        "V01",
+        "V02"
+      ],
+      "gap": 0
+    },
+    {
+      "day": 3,
+      "block": "M",
+      "need": 3,
+      "assigned": [
+        "V03",
+        "V04",
+        "V05"
+      ],
+      "gap": 0
+    },
+    {
+      "day": 3,
+      "block": "A",
+      "need": 2,
+      "assigned": [
+        "V06",
+        "V07"
+      ],
+      "gap": 0
+    },
+    {
+      "day": 4,
+      "block": "M",
+      "need": 3,
+      "assigned": [
+        "V01",
+        "V02",
+        "V08"
+      ],
+      "gap": 0
+    },
+    {
+      "day": 4,
+      "block": "A",
+      "need": 2,
+      "assigned": [
+        "V03",
+        "V04"
+      ],
+      "gap": 0
+    },
+    {
+      "day": 5,
+      "block": "M",
+      "need": 4,
+      "assigned": [
+        "V05",
+        "V06",
+        "V07",
+        "V08"
+      ],
+      "gap": 0
+    },
+    {
+      "day": 5,
+      "block": "A",
+      "need": 2,
+      "assigned": [
+        "V01",
+        "V02"
+      ],
+      "gap": 0
+    },
+    {
+      "day": 6,
+      "block": "M",
+      "need": 4,
+      "assigned": [
+        "V03",
+        "V04",
+        "V05",
+        "V06"
+      ],
+      "gap": 0
+    },
+    {
+      "day": 6,
+      "block": "A",
+      "need": 2,
+      "assigned": [
+        "V07",
+        "V08"
+      ],
+      "gap": 0
+    },
+    {
+      "day": 7,
+      "block": "M",
+      "need": 4,
+      "assigned": [
+        "V01",
+        "V02",
+        "V03",
+        "V04"
+      ],
+      "gap": 0
+    },
+    {
+      "day": 7,
+      "block": "A",
+      "need": 2,
+      "assigned": [
+        "V05",
+        "V06"
+      ],
+      "gap": 0
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="387" viewBox="0 0 1000 387"><title>V4. A minimum-cost maximum-flow network for Monday</title><defs>
+<marker id="a0" markerWidth="9" markerHeight="8" refX="8.6" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 8"><path d="M0 0L9 4L0 8Z" fill="#163554"/></marker>
+<marker id="a1" markerWidth="9" markerHeight="8" refX="8.6" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 8"><path d="M0 0L9 4L0 8Z" fill="#08685f"/></marker>
+<marker id="a2" markerWidth="9" markerHeight="8" refX="8.6" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 8"><path d="M0 0L9 4L0 8Z" fill="#435e76"/></marker>
+<marker id="a3" markerWidth="9" markerHeight="8" refX="8.6" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 8"><path d="M0 0L9 4L0 8Z" fill="#9b470f"/></marker>
+</defs><rect width="100%" height="100%" fill="white"/>
+<text x="64" y="32" text-anchor="middle" font-size="22" font-family="Liberation Sans,Arial,sans-serif" fill="#163554" font-weight="700">Source</text>
+<text x="272" y="32" text-anchor="middle" font-size="22" font-family="Liberation Sans,Arial,sans-serif" fill="#163554" font-weight="700">Volunteer</text>
+<text x="508" y="32" text-anchor="middle" font-size="22" font-family="Liberation Sans,Arial,sans-serif" fill="#163554" font-weight="700">Daily limit</text>
+<text x="735" y="32" text-anchor="middle" font-size="22" font-family="Liberation Sans,Arial,sans-serif" fill="#163554" font-weight="700">Demand</text>
+<text x="939" y="32" text-anchor="middle" font-size="22" font-family="Liberation Sans,Arial,sans-serif" fill="#163554" font-weight="700">Sink</text>
+<ellipse cx="64" cy="188" rx="47" ry="47" stroke="#435e76" fill="#f0f5fa" stroke-width="2.2"/>
+<text x="64" y="195" text-anchor="middle" font-size="21" font-family="Liberation Sans,Arial,sans-serif" fill="#163554" font-weight="700">S</text>
+<ellipse cx="939" cy="188" rx="47" ry="47" stroke="#435e76" fill="#f0f5fa" stroke-width="2.2"/>
+<text x="939" y="195" text-anchor="middle" font-size="21" font-family="Liberation Sans,Arial,sans-serif" fill="#163554" font-weight="700">T</text>
+<rect x="207" y="81" width="130" height="72" rx="12" stroke="#435e76" stroke-width="2.1" fill="#f0f5fa"/>
+<text x="272.0" y="124.0" text-anchor="middle" font-size="23" font-family="Liberation Sans,Arial,sans-serif" fill="#173550" font-weight="700">V01</text>
+<rect x="423" y="81" width="170" height="72" rx="12" stroke="#435e76" stroke-width="2.1" fill="#f0f5fa"/>
+<text x="508.0" y="124.0" text-anchor="middle" font-size="23" font-family="Liberation Sans,Arial,sans-serif" fill="#173550" font-weight="700">V01 / Mon</text>
+<rect x="668" y="81" width="136" height="72" rx="12" stroke="#08685f" stroke-width="2.1" fill="#e5f4ef"/>
+<text x="736.0" y="124.0" text-anchor="middle" font-size="23" font-family="Liberation Sans,Arial,sans-serif" fill="#08685f" font-weight="700">Mon M</text>
+<rect x="207" y="228" width="130" height="72" rx="12" stroke="#435e76" stroke-width="2.1" fill="#f0f5fa"/>
+<text x="272.0" y="271.0" text-anchor="middle" font-size="23" font-family="Liberation Sans,Arial,sans-serif" fill="#173550" font-weight="700">V02</text>
+<rect x="423" y="228" width="170" height="72" rx="12" stroke="#435e76" stroke-width="2.1" fill="#f0f5fa"/>
+<text x="508.0" y="271.0" text-anchor="middle" font-size="23" font-family="Liberation Sans,Arial,sans-serif" fill="#173550" font-weight="700">V02 / Mon</text>
+<rect x="668" y="228" width="136" height="72" rx="12" stroke="#08685f" stroke-width="2.1" fill="#e5f4ef"/>
+<text x="736.0" y="271.0" text-anchor="middle" font-size="23" font-family="Liberation Sans,Arial,sans-serif" fill="#08685f" font-weight="700">Mon A</text>
+<path d="M104 163L207 117" stroke="#08685f" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" marker-end="url(#a1)" />
+<path d="M104 213L207 264" stroke="#08685f" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" marker-end="url(#a1)" />
+<path d="M337 117H423" stroke="#08685f" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" marker-end="url(#a1)" />
+<path d="M337 264H423" stroke="#08685f" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" marker-end="url(#a1)" />
+<path d="M593 117H668" stroke="#435e76" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" stroke-dasharray="8,6" />
+<path d="M593 117L668 264" stroke="#08685f" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" marker-end="url(#a1)" />
+<path d="M593 264L668 117" stroke="#08685f" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" marker-end="url(#a1)" />
+<path d="M804 117L899 163" stroke="#08685f" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" marker-end="url(#a1)" />
+<path d="M804 264L899 213" stroke="#08685f" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" marker-end="url(#a1)" />
+<text x="153" y="108" text-anchor="middle" font-size="20" font-family="Liberation Sans,Arial,sans-serif" fill="#08685f" font-weight="400">1 / 1</text>
+<text x="153" y="282" text-anchor="middle" font-size="20" font-family="Liberation Sans,Arial,sans-serif" fill="#08685f" font-weight="400">1 / 1</text>
+<text x="380" y="103" text-anchor="middle" font-size="19" font-family="Liberation Sans,Arial,sans-serif" fill="#08685f" font-weight="400">1 / 0</text>
+<text x="380" y="250" text-anchor="middle" font-size="19" font-family="Liberation Sans,Arial,sans-serif" fill="#08685f" font-weight="400">1 / 0</text>
+<text x="854" y="108" text-anchor="middle" font-size="20" font-family="Liberation Sans,Arial,sans-serif" fill="#08685f" font-weight="400">1 / 0</text>
+<text x="854" y="282" text-anchor="middle" font-size="20" font-family="Liberation Sans,Arial,sans-serif" fill="#08685f" font-weight="400">1 / 0</text>
+<path d="M28 349H88" stroke="#08685f" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" marker-end="url(#a1)" />
+<text x="100" y="356" text-anchor="start" font-size="20" font-family="Liberation Sans,Arial,sans-serif" fill="#08685f" font-weight="700">Assigned</text>
+<path d="M237 349H297" stroke="#435e76" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" stroke-dasharray="8,6" />
+<text x="312" y="356" text-anchor="start" font-size="20" font-family="Liberation Sans,Arial,sans-serif" fill="#435e76" font-weight="400">Eligible but unused</text>
+<text x="982" y="356" text-anchor="end" font-size="20" font-family="Liberation Sans,Arial,sans-serif" fill="#435e76" font-weight="400">Capacity / cost. Unlabelled arcs are 1 / 0.</text>
+</svg>

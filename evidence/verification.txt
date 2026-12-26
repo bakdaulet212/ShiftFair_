@@ -1,0 +1,1 @@
+Verified 60 inputs, 360 rows, 6 percentiles and paired totals: [2260, 2271]

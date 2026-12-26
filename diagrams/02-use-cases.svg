@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="396" viewBox="0 0 1000 396"><title>V2. Coordinator use cases</title><defs>
+<marker id="a0" markerWidth="9" markerHeight="8" refX="8.6" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 8"><path d="M0 0L9 4L0 8Z" fill="#163554"/></marker>
+<marker id="a1" markerWidth="9" markerHeight="8" refX="8.6" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 8"><path d="M0 0L9 4L0 8Z" fill="#08685f"/></marker>
+<marker id="a2" markerWidth="9" markerHeight="8" refX="8.6" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 8"><path d="M0 0L9 4L0 8Z" fill="#435e76"/></marker>
+<marker id="a3" markerWidth="9" markerHeight="8" refX="8.6" refY="4" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 9 8"><path d="M0 0L9 4L0 8Z" fill="#9b470f"/></marker>
+</defs><rect width="100%" height="100%" fill="white"/>
+<rect x="201" y="6" width="789" height="383" rx="12" stroke="#89a0b4" stroke-width="2.1" fill="#ffffff"/>
+<text x="964" y="42" text-anchor="end" font-size="22" font-family="Liberation Sans,Arial,sans-serif" fill="#163554" font-weight="700">ShiftFair CLI</text>
+<circle cx="92" cy="157" r="18" fill="#e5f4ef" stroke="#08685f" stroke-width="3"/>
+<path d="M92 175V231M55 196H129M92 231L61 266M92 231L123 266" stroke="#08685f" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" />
+<text x="96" y="300" text-anchor="middle" font-size="22" font-family="Liberation Sans,Arial,sans-serif" fill="#163554" font-weight="700">Coordinator</text>
+<path d="M129 196H333M129 196L230 62M129 196L230 332" stroke="#435e76" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" />
+<ellipse cx="463" cy="196" rx="130" ry="40" stroke="#08685f" fill="#e5f4ef" stroke-width="2.2"/>
+<text x="463" y="203" text-anchor="middle" font-size="21" font-family="Liberation Sans,Arial,sans-serif" fill="#08685f" font-weight="700">Plan a week</text>
+<ellipse cx="366" cy="62" rx="136" ry="39" stroke="#435e76" fill="#f0f5fa" stroke-width="2.2"/>
+<text x="366" y="69" text-anchor="middle" font-size="21" font-family="Liberation Sans,Arial,sans-serif" fill="#163554" font-weight="700">Choose baseline</text>
+<ellipse cx="366" cy="332" rx="136" ry="39" stroke="#435e76" fill="#f0f5fa" stroke-width="2.2"/>
+<text x="366" y="339" text-anchor="middle" font-size="21" font-family="Liberation Sans,Arial,sans-serif" fill="#163554" font-weight="700">Export files</text>
+<ellipse cx="828" cy="109" rx="135" ry="40" stroke="#435e76" fill="#f0f5fa" stroke-width="2.2"/>
+<text x="828" y="116" text-anchor="middle" font-size="21" font-family="Liberation Sans,Arial,sans-serif" fill="#163554" font-weight="700">Validate input</text>
+<ellipse cx="828" cy="283" rx="135" ry="40" stroke="#435e76" fill="#f0f5fa" stroke-width="2.2"/>
+<text x="828" y="290" text-anchor="middle" font-size="21" font-family="Liberation Sans,Arial,sans-serif" fill="#163554" font-weight="700">Audit the roster</text>
+<path d="M566 171L716 131" stroke="#163554" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" marker-end="url(#a0)" stroke-dasharray="8,6" />
+<text x="613" y="119" text-anchor="middle" font-size="20" font-family="Liberation Sans,Arial,sans-serif" fill="#163554" font-weight="400">«include»</text>
+<path d="M566 221L716 261" stroke="#163554" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" marker-end="url(#a0)" stroke-dasharray="8,6" />
+<text x="614" y="282" text-anchor="middle" font-size="20" font-family="Liberation Sans,Arial,sans-serif" fill="#163554" font-weight="400">«include»</text>
+<path d="M386 101L417 158" stroke="#08685f" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" marker-end="url(#a1)" stroke-dasharray="8,6" />
+<text x="321" y="135" text-anchor="middle" font-size="20" font-family="Liberation Sans,Arial,sans-serif" fill="#08685f" font-weight="400">«extend»</text>
+<path d="M386 293L417 234" stroke="#08685f" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" marker-end="url(#a1)" stroke-dasharray="8,6" />
+<text x="321" y="271" text-anchor="middle" font-size="20" font-family="Liberation Sans,Arial,sans-serif" fill="#08685f" font-weight="400">«extend»</text>
+</svg>

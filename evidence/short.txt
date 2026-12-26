@@ -1,0 +1,16 @@
+SHORT  filled=35/38  gaps=3  Q=175
+Loads: V01=5  V02=5  V03=5  V04=5  V05=5  V06=5  V07=5
+Mon M  V01 V02 V03
+Mon A  V04 V05
+Tue M  V01 V06 V07
+Tue A  V02 V03
+Wed M  V04 V05 V06
+Wed A  V01 V07
+Thu M  V02 V03 V04
+Thu A  V05 V06
+Fri M  V01 V02 V03 V07
+Fri A  V04 V05
+Sat M  V01 V02 V06 V07
+Sat A  V03 V04
+Sun M  V05 V06 V07  OPEN=1
+Sun A  (none)  OPEN=2

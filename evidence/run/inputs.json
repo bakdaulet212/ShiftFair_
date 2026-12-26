@@ -1,0 +1,2642 @@
+[
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "BBAMBAB",
+      "V02": "AABBBMB",
+      "V03": "BMBBBBA",
+      "V04": "BBBAMAB",
+      "V05": "BBABMBB",
+      "V06": "-BABB-A",
+      "V07": "BMABMBM",
+      "V08": "BBA-ABB"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "MBBMAAB",
+      "V02": "B--BAB-",
+      "V03": "ABMBB--",
+      "V04": "BBAMA-M",
+      "V05": "AAMMMAM",
+      "V06": "-BBBMBB",
+      "V07": "MABBBAB",
+      "V08": "BABBBBB",
+      "V09": "-MBAMBB"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "BB--BBB",
+      "V02": "ABBBMAA",
+      "V03": "BBBBAM-",
+      "V04": "-AAABBB",
+      "V05": "M-AMBBB",
+      "V06": "MBBBBBB",
+      "V07": "ABBMBBA",
+      "V08": "BABBBAB",
+      "V09": "BABBBAM",
+      "V10": "ABMBMBA"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "MBABB--",
+      "V02": "BMMBABA",
+      "V03": "BMBBBBB",
+      "V04": "-BBA-BA",
+      "V05": "BBBBABA",
+      "V06": "BB-MMBA",
+      "V07": "BABAABB",
+      "V08": "BBBBBBM"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "MMAM-AB",
+      "V02": "BBMBMMM",
+      "V03": "MBBBBMA",
+      "V04": "BBBB-BB",
+      "V05": "BMA-BBB",
+      "V06": "ABBBBBA",
+      "V07": "BAMAB--",
+      "V08": "BMBAABM",
+      "V09": "AMBMABA"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "BBBBBB-",
+      "V02": "ABBBMAM",
+      "V03": "BB-MMBB",
+      "V04": "MBMBM-B",
+      "V05": "MMBBMBB",
+      "V06": "BMBBBBM",
+      "V07": "AMM-AB-",
+      "V08": "BAABAAA",
+      "V09": "B-B-BB-",
+      "V10": "BAB--MB"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "BBAM-BA",
+      "V02": "BABMBBA",
+      "V03": "BBMBBMB",
+      "V04": "BBA-BBA",
+      "V05": "-MBMBBM",
+      "V06": "BABBBBB",
+      "V07": "BB-ABAB",
+      "V08": "-BBMBAM"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "AMB-BA-",
+      "V02": "B-A--AB",
+      "V03": "MMBBBAB",
+      "V04": "-BMMMAB",
+      "V05": "MBBAB--",
+      "V06": "MBAABAM",
+      "V07": "BBMBBBB",
+      "V08": "MBMABMA",
+      "V09": "-BBBBAB"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "MBMB-MB",
+      "V02": "MBAAAMB",
+      "V03": "-M-MABA",
+      "V04": "MMB-BAB",
+      "V05": "ABABBBM",
+      "V06": "-BAMBBB",
+      "V07": "BMABMB-",
+      "V08": "BBBBBMM",
+      "V09": "BB-BBBM",
+      "V10": "M-AMAAB"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "AAMB-BB",
+      "V02": "-BB-ABA",
+      "V03": "BMMMBBB",
+      "V04": "BABMMBB",
+      "V05": "A-MMMBM",
+      "V06": "BB-AA-A",
+      "V07": "BMBMBBM",
+      "V08": "--B--AB"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "BABMBBB",
+      "V02": "MBAMBB-",
+      "V03": "BBAMBAB",
+      "V04": "BMBBBB-",
+      "V05": "-MBAABA",
+      "V06": "BA-BBMM",
+      "V07": "A-ABBBB",
+      "V08": "MBABMB-",
+      "V09": "MBBAAMM"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "ABBABBM",
+      "V02": "BBB-A-B",
+      "V03": "B-BBBBM",
+      "V04": "-B-MM-A",
+      "V05": "ABBBABA",
+      "V06": "MBBBBAM",
+      "V07": "M-BABAB",
+      "V08": "B-MBABA",
+      "V09": "-BBM-AB",
+      "V10": "BMMM-BM"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "ABBM-AM",
+      "V02": "BBBBBMA",
+      "V03": "MB-B-BA",
+      "V04": "AB--BB-",
+      "V05": "BBMAMAB",
+      "V06": "MB-MBAA",
+      "V07": "BAA-BBB",
+      "V08": "BAABBMM"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "MBBBMMM",
+      "V02": "MBMBMMA",
+      "V03": "BB-MMBB",
+      "V04": "BBBBBMB",
+      "V05": "ABBAAAA",
+      "V06": "MBBBBBB",
+      "V07": "MBAMMBM",
+      "V08": "ABAMAMM",
+      "V09": "MA-BBAB"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "MBBBMMB",
+      "V02": "BABABMM",
+      "V03": "BAMBBMB",
+      "V04": "BMBMA-M",
+      "V05": "BABABBB",
+      "V06": "MBBM-BB",
+      "V07": "MAMBBMB",
+      "V08": "-M-BMB-",
+      "V09": "ABBAAAB",
+      "V10": "-AMBB-M"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "B-BMB-B",
+      "V02": "BBBMABM",
+      "V03": "MMBBBMB",
+      "V04": "BMAA-BA",
+      "V05": "BBBABBA",
+      "V06": "B-MMBBB",
+      "V07": "MAB-M-A",
+      "V08": "BBABMBA"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "AAAAABM",
+      "V02": "B-AAMBA",
+      "V03": "BBMBBB-",
+      "V04": "ABMMAMB",
+      "V05": "AABBM-B",
+      "V06": "BBBMMAA",
+      "V07": "-BB-BAB",
+      "V08": "ABABA-M",
+      "V09": "MAABBAA"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "BBBMBBB",
+      "V02": "M-ABMBA",
+      "V03": "BBAB-BB",
+      "V04": "MBBBMBB",
+      "V05": "BA-BABM",
+      "V06": "BBB-A-B",
+      "V07": "ABABBMB",
+      "V08": "BBAMBMB",
+      "V09": "BBMBBAA",
+      "V10": "BBM-BAA"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "MBAMAAA",
+      "V02": "AMMBABB",
+      "V03": "BBMMBBM",
+      "V04": "BBBMM-B",
+      "V05": "MBBBBBB",
+      "V06": "AMABMBB",
+      "V07": "MMBAAAM",
+      "V08": "BBBABBB"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "BBBBABM",
+      "V02": "MMMAMMA",
+      "V03": "ABM-MBA",
+      "V04": "BBA-BBA",
+      "V05": "BMBBBBM",
+      "V06": "BBBAMBM",
+      "V07": "B-AAMAB",
+      "V08": "ABBBM-A",
+      "V09": "MBMMMAB"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "BBBBMBB",
+      "V02": "BBMABMA",
+      "V03": "BAMABAA",
+      "V04": "BBA-B--",
+      "V05": "MBMBMM-",
+      "V06": "BBMM-BA",
+      "V07": "MBBAMBB",
+      "V08": "AMBBBBB",
+      "V09": "AMBBABB",
+      "V10": "MB-BABB"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "MBBAMBB",
+      "V02": "BBM-AB-",
+      "V03": "BMM-BBB",
+      "V04": "B-AAMBA",
+      "V05": "MBMBABA",
+      "V06": "AM-BMBM",
+      "V07": "BBBBBBM",
+      "V08": "ABMBBAA"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "BM-BMMB",
+      "V02": "ABMBABB",
+      "V03": "BBB-BBA",
+      "V04": "MBBBBBB",
+      "V05": "BBMBABB",
+      "V06": "BMBBM-B",
+      "V07": "-BBBABB",
+      "V08": "AABMBBA",
+      "V09": "BB-BAAA"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "BBB-BAB",
+      "V02": "MMAMA--",
+      "V03": "BABBA-B",
+      "V04": "BBBBABA",
+      "V05": "BBA-ABB",
+      "V06": "ABMMABM",
+      "V07": "M--MBBA",
+      "V08": "AMABBMM",
+      "V09": "BBBMBBB",
+      "V10": "BMB-A-B"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "BBMBMB-",
+      "V02": "BMBBBAB",
+      "V03": "BMBBBAA",
+      "V04": "B-BBMAA",
+      "V05": "BABBAB-",
+      "V06": "-BBBBBM",
+      "V07": "BB-AMMA",
+      "V08": "BBMBBBB"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "ABBMBB-",
+      "V02": "BMAABMB",
+      "V03": "BBBBBMA",
+      "V04": "AMBB-BA",
+      "V05": "MMA-BBM",
+      "V06": "B-MBMAB",
+      "V07": "AABA-BM",
+      "V08": "-ABBAAM",
+      "V09": "BA-M-BB"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "BMMB-BB",
+      "V02": "-BBBBBA",
+      "V03": "BBB-BMM",
+      "V04": "BBBAB-B",
+      "V05": "MBM--BB",
+      "V06": "BBABMBM",
+      "V07": "BAAB--B",
+      "V08": "B-AABB-",
+      "V09": "BMBBBB-",
+      "V10": "-M-MBAB"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "BBBM-BA",
+      "V02": "ABMBA-B",
+      "V03": "B-BBBBB",
+      "V04": "-BBMBAB",
+      "V05": "BB-AABB",
+      "V06": "BBMBMBM",
+      "V07": "B-BABAA",
+      "V08": "ABAABMA"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "MMBMMAA",
+      "V02": "MABMM-M",
+      "V03": "-BABMBB",
+      "V04": "BBMMBM-",
+      "V05": "BBMBBMM",
+      "V06": "AMA-BBA",
+      "V07": "AMBBBMM",
+      "V08": "BMBA-MB",
+      "V09": "ABBAABB"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "BABMBAA",
+      "V02": "BMAMABA",
+      "V03": "BABAMAA",
+      "V04": "BBMBMBM",
+      "V05": "ABBBBBB",
+      "V06": "ABB-BAM",
+      "V07": "MA-AABA",
+      "V08": "BBABBBB",
+      "V09": "BMMB-BB",
+      "V10": "MMBBBBB"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "BM-BMMA",
+      "V02": "BBABBM-",
+      "V03": "MBBBBBB",
+      "V04": "--BBBBB",
+      "V05": "BBMAABB",
+      "V06": "M-MABAB",
+      "V07": "ABMBBBB",
+      "V08": "B-BBAAB"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "-MABMMM",
+      "V02": "BMBBMBA",
+      "V03": "AB--BAM",
+      "V04": "AABMMBB",
+      "V05": "BBAMBB-",
+      "V06": "BBBMBBM",
+      "V07": "BM-AAAB",
+      "V08": "BBBBBAM",
+      "V09": "BBB-MBB"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "-MABABM",
+      "V02": "BBBBBA-",
+      "V03": "BM-BBBB",
+      "V04": "M-MBMM-",
+      "V05": "--AMABM",
+      "V06": "BBBBBBM",
+      "V07": "AMABA-A",
+      "V08": "BAB--B-",
+      "V09": "AAM--BB",
+      "V10": "BABBBBB"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "BBBMBBB",
+      "V02": "MBBBBBA",
+      "V03": "BBAAA-B",
+      "V04": "BABBBBM",
+      "V05": "-BMMBBM",
+      "V06": "AMM-BAA",
+      "V07": "MM-BBBM",
+      "V08": "MMA-MMM"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "BBBBBAB",
+      "V02": "AA-BMMB",
+      "V03": "BB--MBB",
+      "V04": "BBBBMAM",
+      "V05": "BBBAAMB",
+      "V06": "BBBMMMB",
+      "V07": "BABAB-B",
+      "V08": "BAAMMMM",
+      "V09": "-MMBAMB"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "BBBBMBB",
+      "V02": "BBBMABB",
+      "V03": "BAB-BA-",
+      "V04": "B-MAMM-",
+      "V05": "B-M-BBB",
+      "V06": "BAAAMBB",
+      "V07": "BBBBBB-",
+      "V08": "ABABMBM",
+      "V09": "BB-B-BM",
+      "V10": "MBB-ABM"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "ABBBBB-",
+      "V02": "BMBABBB",
+      "V03": "BBABBAM",
+      "V04": "ABBMBAB",
+      "V05": "MBABMBA",
+      "V06": "AMABBBB",
+      "V07": "MBBMB-M",
+      "V08": "MM-MABB"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "B-BBBBB",
+      "V02": "ABMBBMA",
+      "V03": "BABBB--",
+      "V04": "MABBBBB",
+      "V05": "-BMA-BB",
+      "V06": "-B-AMBB",
+      "V07": "BMBBBBB",
+      "V08": "MBAMB-A",
+      "V09": "B-B-BA-"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "BAB-BAB",
+      "V02": "MAMABAB",
+      "V03": "BMBBMB-",
+      "V04": "ABBBB-A",
+      "V05": "MBB-BMM",
+      "V06": "AAMMABM",
+      "V07": "AMBMB-B",
+      "V08": "ABBB-BB",
+      "V09": "BBABBMM",
+      "V10": "ABMBBBM"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "MAMABBM",
+      "V02": "AMBMB--",
+      "V03": "AABBBMB",
+      "V04": "AMA-B-M",
+      "V05": "BBBBBBB",
+      "V06": "AAMAMBB",
+      "V07": "MBB-BBA",
+      "V08": "B--BB-B"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "AB-MBBM",
+      "V02": "ABA-BMB",
+      "V03": "BABMBMB",
+      "V04": "MBBB-BB",
+      "V05": "ABMMMAB",
+      "V06": "ABBMA-B",
+      "V07": "BB-BMBA",
+      "V08": "-BBABMB",
+      "V09": "BB--MAB"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "AMMBBBB",
+      "V02": "ABBBBBA",
+      "V03": "MMBMBB-",
+      "V04": "B-BBMBB",
+      "V05": "MBMBBB-",
+      "V06": "ABBMBBA",
+      "V07": "MBABAA-",
+      "V08": "MABABBB",
+      "V09": "BAM--BB",
+      "V10": "BMBMBBB"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "B-MMBBB",
+      "V02": "-A-MB-M",
+      "V03": "BBMBB-B",
+      "V04": "BAMBA--",
+      "V05": "BBBBBBA",
+      "V06": "BBBBBB-",
+      "V07": "MM-MMMB",
+      "V08": "AAMMBBB"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "-BMABBA",
+      "V02": "A-AABBB",
+      "V03": "AMBBA-B",
+      "V04": "ABBBBA-",
+      "V05": "-BBMBBM",
+      "V06": "BBBB-BB",
+      "V07": "BABBMBB",
+      "V08": "-BAMBBB",
+      "V09": "MABBB-B"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "ABBMM-M",
+      "V02": "-MBBBAA",
+      "V03": "BA-BBM-",
+      "V04": "-BMBB-A",
+      "V05": "ABMMM-B",
+      "V06": "BA-BBBA",
+      "V07": "BBBBMAB",
+      "V08": "BABB-MM",
+      "V09": "-BBBBAM",
+      "V10": "MABB-A-"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "MA-A--M",
+      "V02": "MAB-BMB",
+      "V03": "BMBB-AB",
+      "V04": "BMMBB--",
+      "V05": "BAABBBB",
+      "V06": "BBBB-BB",
+      "V07": "AB-ABMA",
+      "V08": "BMA-ABB"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "BABBMBB",
+      "V02": "B--ABBM",
+      "V03": "BBBB-BA",
+      "V04": "MA-BBMM",
+      "V05": "BBMMA-A",
+      "V06": "BMABMMM",
+      "V07": "BBB-MMB",
+      "V08": "ABBBMB-",
+      "V09": "MBM-BMA"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "AAAABA-",
+      "V02": "A-MMBAB",
+      "V03": "BBBMBAB",
+      "V04": "-ABBBBM",
+      "V05": "BB-AAAB",
+      "V06": "MBBBBMB",
+      "V07": "BBBMBMB",
+      "V08": "MB-ABMB",
+      "V09": "BBBMABB",
+      "V10": "BABBB-M"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "BMBABMB",
+      "V02": "MBBMBMB",
+      "V03": "BMM--AM",
+      "V04": "MBMAABM",
+      "V05": "BBBMMBM",
+      "V06": "ABBMAMM",
+      "V07": "AMMMABA",
+      "V08": "ABBAB-B"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "-AMBB--",
+      "V02": "BMBBBBB",
+      "V03": "BAMMAAB",
+      "V04": "MABBBBB",
+      "V05": "MB-MBAA",
+      "V06": "MMABBAA",
+      "V07": "BBBBMM-",
+      "V08": "BB-BABA",
+      "V09": "A-MABMA"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "AMBMAB-",
+      "V02": "AB-MBBA",
+      "V03": "MBABBBB",
+      "V04": "BBBBBAM",
+      "V05": "MBBMBMB",
+      "V06": "AMMBABB",
+      "V07": "BBBBABB",
+      "V08": "BMBB-AB",
+      "V09": "--BABBB",
+      "V10": "BMB-MAM"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "MBMBMBB",
+      "V02": "ABBBBBA",
+      "V03": "BABB-MA",
+      "V04": "BMBABBB",
+      "V05": "MBABABB",
+      "V06": "BBBBMBA",
+      "V07": "-AAMBMB",
+      "V08": "BMAAMBB"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "B-BABAB",
+      "V02": "MBAMAB-",
+      "V03": "A--MMMB",
+      "V04": "ABBBBBB",
+      "V05": "BBMBBM-",
+      "V06": "MBBBA--",
+      "V07": "BBAMMMM",
+      "V08": "BABABBB",
+      "V09": "MBBBABB"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "BBABBBB",
+      "V02": "BB-MBBM",
+      "V03": "BMAAMMB",
+      "V04": "BABB-M-",
+      "V05": "BAAMBBA",
+      "V06": "BMABMM-",
+      "V07": "BB-AAAM",
+      "V08": "AMBMBBB",
+      "V09": "ABBMMAB",
+      "V10": "AA-MBMA"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "BMBABAA",
+      "V02": "BABBB-B",
+      "V03": "BBBBBMM",
+      "V04": "BMMABA-",
+      "V05": "MM-BBMM",
+      "V06": "BBABBMB",
+      "V07": "-AMAAAB",
+      "V08": "A-BBBMA"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "-BMBBBA",
+      "V02": "ABBBBAA",
+      "V03": "BABBB-M",
+      "V04": "BBB-MBB",
+      "V05": "MBAABMB",
+      "V06": "AAMABMB",
+      "V07": "AAMBAAB",
+      "V08": "MBBMBBM",
+      "V09": "M-AAAAB"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "BBABBBA",
+      "V02": "MA-BBMB",
+      "V03": "MBBA-MB",
+      "V04": "MBBABMB",
+      "V05": "-MBMMAB",
+      "V06": "-BB-B-B",
+      "V07": "BAABMAA",
+      "V08": "-BMBA-A",
+      "V09": "BAB-BBM",
+      "V10": "B-BBMBM"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "-B-BBMB",
+      "V02": "BB-BBBA",
+      "V03": "BBBBBBB",
+      "V04": "BMBMBAB",
+      "V05": "BABMBBA",
+      "V06": "MABAB-A",
+      "V07": "B-ABABA",
+      "V08": "ABMAM-B"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "BMBB-AA",
+      "V02": "MBBBABM",
+      "V03": "AA-BAAM",
+      "V04": "BM-BABB",
+      "V05": "BBMAMBM",
+      "V06": "MMBABBB",
+      "V07": "BAAMMBB",
+      "V08": "ABMBAMB",
+      "V09": "ABMBBMB"
+    }
+  },
+  {
+    "cap": 5,
+    "demand": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "availability": {
+      "V01": "MBB-BBB",
+      "V02": "-BABBBB",
+      "V03": "ABBBBMB",
+      "V04": "BA-BBBM",
+      "V05": "-BBBMAM",
+      "V06": "ABABMBB",
+      "V07": "AABB-BB",
+      "V08": "BBBBMMM",
+      "V09": "BMABABB",
+      "V10": "BBA-BAA"
+    }
+  }
+]
