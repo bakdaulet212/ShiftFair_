@@ -1,89 +1,69 @@
-# ShiftFair_
+# ShiftFair
 
-ShiftFair schedules campus volunteers for a seven-day event. It first fills as
-many shifts as possible, then balances the workload. Each volunteer can work
-one shift per day up to a weekly limit.
+**Midterm review · Week 5 · Git tag `mtr`**
 
-[Open the demo in Colab](https://colab.research.google.com/github/bakdaulet212/ShiftFair_/blob/pa2/ShiftFair_Demo.ipynb)
-and choose **Runtime → Run all**. The [notebook](ShiftFair_Demo.ipynb)
-contains the Python files, samples, 16 tests and evaluation.
+A coordinator needs 38 two-hour duties covered in a week. ShiftFair fills
+as many as availability and caps permit, then balances duty counts.
+No volunteer can work twice on the same day. Only synthetic data are used.
 
-| Example | Filled | Open |
-|---|---:|---:|
-| Monday, greedy | 1/2 | 1 |
-| Monday, ShiftFair | 2/2 | 0 |
-| Eight volunteers | 38/38 | 0 |
-| Seven volunteers | 35/38 | 3 |
+## Run the demo
 
-## Local run
-
-Python 3.10 or later is sufficient. Run the commands from the project root.
-Use `py -3` on Windows or `python3` on Linux if needed.
+- **Offline:** download [ShiftFair.html](ShiftFair.html) and open it in a browser.
+  Try 8, then 7 volunteers. Switch to Monday and compare Greedy with ShiftFair.
+  The demo recalculates the roster, flags openings and downloads CSV or JSON.
+- **Python without an installation:** upload [ShiftFair_Demo.ipynb](ShiftFair_Demo.ipynb)
+  to [Google Colab](https://colab.research.google.com/) and choose Runtime → Run all.
+  The notebook contains the Python sources, cases, tests and evaluation.
+- **Local Python:** run from this directory with Python 3.10 or later.
+  Standard library only. On Windows, `py -3` can replace `python`.
 
 ```sh
 python -m unittest discover -v
-python check_results.py
-python shiftfair.py examples/monday.json --baseline
-python shiftfair.py examples/monday.json
-python shiftfair.py examples/full.json --out out-first
-python shiftfair.py examples/short.json
+python verify_mtr.py out-demo
+python check_results.py evidence/mtr/run
 python evaluate.py out-review
 python check_results.py out-review
 ```
 
-Run separately. SHORT intentionally returns 1, so a shell set to stop on
-errors would stop at the baseline. COMPLETE returns 0. Invalid input or an
-existing export folder returns 2. Use fresh output names for subsequent runs.
-The evaluation exits 0 when its gates pass. It can take several seconds.
-The full example needs no packages, network, API keys or user records.
+Use fresh folder names for each replay. The optional `node check_demo.js`
+compares the HTML solver against Python. Pass the Python executable as its
+first argument if `python` is unavailable.
 
-## A two-position example
+## CLI scenarios
 
-```json
-{
-  "cap": 1,
-  "demand": [[1,1],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0]],
-  "availability": {"V01":"B------","V02":"M------"}
-}
-```
+Run separately. A shortage is valid and returns exit code 1.
 
-Monday first. V01 can work either block. V02 can work only the morning.
-Greedy spends V01 on the morning and misses the afternoon. The default gives:
+| Command | Expected output | Exit |
+|---|---|---:|
+| `python shiftfair.py examples/monday.json --baseline` | Greedy fills 1/2 | 1 |
+| `python shiftfair.py examples/monday.json` | V02 morning, V01 afternoon | 0 |
+| `python shiftfair.py examples/full.json --out out-full` | 38/38, Q = 182 | 0 |
+| `python shiftfair.py examples/short.json --out out-short` | 35/38, three Sunday gaps | 1 |
+| `python shiftfair.py examples/invalid.json` | demand.Mon.M | 2 |
 
-```text
-COMPLETE  filled=2/2  gaps=0  Q=2
-Loads: V01=1  V02=1
-Mon M  V02
-Mon A  V01
-```
+Each request has `cap` (1–7), seven `demand` pairs [morning, afternoon]
+and 1–16 IDs with seven `availability` codes. M, A, B and - mean morning,
+afternoon, either and unavailable. A new export directory receives
+`roster.csv` and `summary.json`. The CLI refuses an existing target.
 
-M = morning, A = afternoon, B = either, - = unavailable. Each block lasts
-two hours. One daily duty maximum. The weekly cap is shared by all volunteers.
-The eight-person example fills all 38 positions. At seven people, three
-positions stay open. A SHORT report is a planning aid. Review the gaps before
-sharing. CSV and JSON examples are under evidence/full and evidence/short.
-Keep data synthetic. The CLI does not provide access control or encryption.
+## Review evidence
 
-## Evidence map
+- [Word progress report](docs/MTR_Progress_Report.docx), [task board](docs/board.md),
+  [plan](docs/plan.md), [burndown data](evidence/mtr/burndown.csv),
+  [risk register](docs/risks.md) and [actuals log](docs/actuals.csv).
+- [23 tests](evidence/mtr/tests.txt), [week 5 tests](tests/test_mtr.py),
+  [input errors](evidence/mtr/demo/invalid.csv), [cap tests](evidence/mtr/demo/caps.csv)
+  and [HTML parity](evidence/mtr/parity.txt).
+- [60 inputs](evidence/mtr/run/inputs.json), [360 timings](evidence/mtr/run/observations.csv),
+  [run summary](evidence/mtr/run/summary.json), [independent replay](evidence/mtr/verification.txt)
+  and [live examples](evidence/mtr/demo).
+- [Requirements](docs/srs.md), [architecture](docs/architecture.md),
+  [flow decision](docs/adr/001-flow.md), [protocol](docs/protocol.md),
+  [review record](docs/supervisor-feedback.md), [AI Use Statement](docs/AI_Use_Statement.md)
+  and [key prompts](docs/ai-log.md).
 
-* [SRS and tests](docs/srs.md), [task board](docs/board.md), [schedule](docs/plan.md)
-  and [risk register](docs/risks.md)
-* [View descriptions](docs/architecture.md), [SVG sources and PNG exports](diagrams),
-  [ADR-01](docs/adr/001-flow.md), [ADR-02](docs/adr/002-local.md)
-* [Protocol](docs/protocol.md), [tests](tests/test_planner.py),
-  [test log](evidence/tests.txt), [measured summary](evidence/run/summary.json),
-  [360 measurements](evidence/run/observations.csv), [60 cases](evidence/run/inputs.json)
-* [Supervisor record](docs/supervisor-feedback.md) and [AI log](docs/ai-log.md)
-
-## Version history
-
-The [pa2 snapshot](https://github.com/bakdaulet212/ShiftFair_/tree/pa2)
-is the original submission. The AI log on `main` summarises the key prompts in English.
-The original prompts are in `docs/ai-log.md` inside the preparation bundle at `bc3de32`.
-The files in `evidence/` contain the original measurements. Use a new output directory for each run.
-
-The [preparation history](history/ShiftFair_.bundle) contains the seven
-commits cited in the report. To inspect that history separately, run
-`git clone history/ShiftFair.bundle preparation` and
-`git -C preparation log --oneline pa2`. The bundled tag points to
-`bc3de32`. The public [submission commit](https://github.com/bakdaulet212/ShiftFair_/commit/19f5d8e01dd2bc033cc391f7efc7f589f342ac8a) is `19f5d8e`.
+The PA2 submission and its tag remain separate. The older records directly
+under `evidence/` belong to PA2. MTR results are in `evidence/mtr/`.
+The preparation bundle under `history/` holds local PA2 history. Its commit
+IDs can differ from GitHub upload commits. The optional CSV importer, extra
+volunteer scenario and human pilot remain open.

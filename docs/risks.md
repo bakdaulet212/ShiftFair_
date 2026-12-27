@@ -24,3 +24,23 @@ Total expected exposure = KZT 19,300. The 12 h reserve covers
 the expected labour component, not simultaneous worst cases. No paid service
 is necessary. Spending over KZT 5,000 requires a budget decision. Use the lab
 and a digital guide first. Review any high-impact event immediately.
+
+## Week 5 review
+
+The estimates above remain the baseline. Synthetic test counts do not estimate
+future event probabilities. S1 reviews the following actions at the next checkpoint.
+
+| Risk | State and evidence | Next response |
+|---|---|---|
+| R-01 | Monitored. The audit rejected a double booking. All 512 small-case objective pairs matched. | Keep the independent audit before every export and add each new failing case. |
+| R-02 | Demonstrated in the seven-person fixture. Sunday has one morning and two afternoon openings. | Confirm availability before rerunning. Reconcile all 14 block rows in B04. |
+| R-03 | Monitored. Highest p95 in three reference rounds was 6.643323 ms. | Repeat on the presentation computer. Investigate any round above 500 ms. |
+| R-04 | Open. No pilot results are available. | Check approval and recruitment by week 8. Leave AT-11 open without consent. |
+| R-05 | Controlled for the demo. All IDs and cases are synthetic. | Keep real attendance lists outside the repository. |
+| R-06 | Open. A Python notebook and offline HTML copy provide fallback paths. | Rehearse locally and keep a separate copy of the bundle. |
+| R-07 | Open. Actual costs were not recorded. | Prefer digital materials. Record new costs as they occur. |
+| R-08 | Open. Two cards passed, but actual hours were not tracked. | Start a weekly time log. Prioritise B04 ahead of the optional B03. |
+
+Evidence: [run summary](../evidence/mtr/run/summary.json),
+[short roster](../evidence/mtr/demo/short/roster.csv),
+[tests](../evidence/mtr/tests.txt).

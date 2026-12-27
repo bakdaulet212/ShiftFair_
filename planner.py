@@ -8,36 +8,44 @@ def unique(pairs):
     result = {}
     for key, value in pairs:
         if key in result:
-            raise ValueError("duplicate field or volunteer ID")
+            name = "availability." + key if re.fullmatch(r"V[0-9]{2}", key) else key
+            raise ValueError(f"{name}: duplicate key")
         result[key] = value
     return result
 
 
 def check_input(case):
-    if type(case) is not dict or set(case) != {"cap", "demand", "availability"}:
-        raise ValueError("expected exactly cap, demand and availability")
+    fields = {"cap", "demand", "availability"}
+    if type(case) is not dict:
+        raise ValueError("request: expected a JSON object")
+    if fields - set(case):
+        raise ValueError(f"{min(fields - set(case))}: required field missing")
+    if set(case) - fields:
+        raise ValueError(f"{min(set(case) - fields)}: unexpected field")
     if type(case["cap"]) is not int or not 1 <= case["cap"] <= 7:
-        raise ValueError("cap must be an integer from 1 to 7")
+        raise ValueError("cap: expected an integer from 1 to 7")
+
     demand = case["demand"]
-    if (
-        type(demand) is not list
-        or len(demand) != 7
-        or any(
-            type(row) is not list
-            or len(row) != 2
-            or any(type(n) is not int or not 0 <= n <= 16 for n in row)
-            for row in demand
-        )
-    ):
-        raise ValueError("demand requires seven [M, A] integer pairs in 0..16")
+    if type(demand) is not list or len(demand) != 7:
+        raise ValueError("demand: expected seven days, Mon to Sun")
+    for day, row in zip(DAYS, demand):
+        if type(row) is not list or len(row) != 2:
+            raise ValueError(f"demand.{day}: expected [M, A]")
+        for block, count in zip("MA", row):
+            if type(count) is not int or not 0 <= count <= 16:
+                raise ValueError(f"demand.{day}.{block}: expected an integer from 0 to 16")
+
     people = case["availability"]
     if type(people) is not dict or not 1 <= len(people) <= 16:
-        raise ValueError("use 1 to 16 volunteers")
+        raise ValueError("availability: expected 1 to 16 volunteers")
     for pid, week in people.items():
-        if not re.fullmatch(r"V(0[1-9]|[1-9][0-9])", pid):
-            raise ValueError("IDs must be V01 to V99")
-        if type(week) is not str or not re.fullmatch("[MAB-]{7}", week):
-            raise ValueError("use exactly seven M, A, B or - codes")
+        if not isinstance(pid, str) or not re.fullmatch(r"V(0[1-9]|[1-9][0-9])", pid):
+            raise ValueError(f"availability.{pid}: expected an ID from V01 to V99")
+        if type(week) is not str or len(week) != 7:
+            raise ValueError(f"availability.{pid}: expected seven codes, Mon to Sun")
+        for day, code in zip(DAYS, week):
+            if code not in "MAB-":
+                raise ValueError(f"availability.{pid}.{day}: expected M, A, B or -")
     return case
 
 

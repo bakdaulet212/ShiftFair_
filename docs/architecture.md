@@ -33,3 +33,13 @@ Kazakhstan Law No. 94-V, On Personal Data and their Protection, arts. 7,
 Review lawful collection, consent or a permitted exception, confidentiality,
 minimum fields, retention and storage within Kazakhstan before a real pilot.
 See supervisor-feedback.md. https://adilet.zan.kz/eng/docs/Z1300000094
+
+## MTR demo path
+
+The Python command, export and independent audit remain the reference path.
+The notebook contains copies of the current Python sources and tests. The
+offline HTML file offers four synthetic inputs and a weekly cap. Its local
+JavaScript implementation returns the same result structure as Python.
+`check_demo.js` checks both policies on the four presets with all seven caps
+and the 60 seeded weeks. This checks assignment parity, not browser rendering.
+No volunteer record leaves the device when the local demo runs.

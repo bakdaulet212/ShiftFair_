@@ -1,0 +1,28 @@
+test_B01_structure_and_duplicate (tests.test_mtr.ReviewTests.test_B01_structure_and_duplicate) ... ok
+test_B01_twelve_diagnostics_before_export (tests.test_mtr.ReviewTests.test_B01_twelve_diagnostics_before_export) ... ok
+test_B02_17th_rejected (tests.test_mtr.ReviewTests.test_B02_17th_rejected) ... ok
+test_B02_max_team_all_caps (tests.test_mtr.ReviewTests.test_B02_max_team_all_caps) ... ok
+test_B02_max_team_sparse_day (tests.test_mtr.ReviewTests.test_B02_max_team_sparse_day) ... ok
+test_B02_single_volunteer_last_id (tests.test_mtr.ReviewTests.test_B02_single_volunteer_last_id) ... ok
+test_B02_weekly_cap_one_oracle (tests.test_mtr.ReviewTests.test_B02_weekly_cap_one_oracle) ... ok
+test_AT01_bad_shape (tests.test_planner.PlannerTests.test_AT01_bad_shape) ... ok
+test_AT01_duplicate (tests.test_planner.PlannerTests.test_AT01_duplicate) ... ok
+test_AT01_valid (tests.test_planner.PlannerTests.test_AT01_valid) ... ok
+test_AT02_audit_rejects_every_violation (tests.test_planner.PlannerTests.test_AT02_audit_rejects_every_violation) ... ok
+test_AT02_unavailable (tests.test_planner.PlannerTests.test_AT02_unavailable) ... ok
+test_AT03_counterexample (tests.test_planner.PlannerTests.test_AT03_counterexample) ... ok
+test_AT03_seven (tests.test_planner.PlannerTests.test_AT03_seven) ... ok
+test_AT04_fairness (tests.test_planner.PlannerTests.test_AT04_fairness) ... ok
+test_AT05_shortfall (tests.test_planner.PlannerTests.test_AT05_shortfall) ... ok
+test_AT05_zero_demand (tests.test_planner.PlannerTests.test_AT05_zero_demand) ... ok
+test_AT06_exports (tests.test_planner.PlannerTests.test_AT06_exports) ... ok
+test_AT06_invalid_has_no_output (tests.test_planner.PlannerTests.test_AT06_invalid_has_no_output) ... ok
+test_AT07_baseline_option (tests.test_planner.PlannerTests.test_AT07_baseline_option) ... ok
+test_AT08_oracle (tests.test_planner.PlannerTests.test_AT08_oracle) ... ok
+test_AT09_input_order (tests.test_planner.PlannerTests.test_AT09_input_order) ... ok
+test_AT09_max_size (tests.test_planner.PlannerTests.test_AT09_max_size) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 1.495s
+
+OK

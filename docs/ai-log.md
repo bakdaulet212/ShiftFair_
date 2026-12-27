@@ -1,14 +1,21 @@
 # AI use and key prompts
 
-I used OpenAI ChatGPT with Codex to help select the topic, draft and revise the report, design diagrams, estimate effort and risks, implement the Python prototype and tests, run the synthetic comparison and package the project.
+## Midterm review
 
-## Key prompts
+Key requests, summarised from Kazakh
 
-Translated from Russian, with personal details omitted.
+1. Explain what the midterm requires.
+2. Prepare the complete review package and improve the code.
+3. Keep the AI log brief.
 
-1. "Help me choose a topic"
-2. "Look at my code and tell me where the error is."
-3. "How do I upload files to GitHub and make a tag?"
-4. "Check my work and tell me what to fix or add."
+OpenAI ChatGPT with Codex helped implement validation and tests, run and
+verify synthetic cases, build the demo and notebook, and draft the report,
+chart, board, risk updates and review notes. Actual hours and expenses were
+not recorded. The oral review is individual and takes place without AI.
 
-The evaluation used synthetic data. The volunteer coordinator pilot and supervisor review are still pending.
+## PA2
+
+Earlier requests covered choosing a topic, preparing the assignment and
+making a local demo easy to run. ChatGPT with Codex assisted with design,
+code, tests, analysis and documentation. Original prompts are preserved in
+the preparation bundle under `history/` at `bc3de32`.

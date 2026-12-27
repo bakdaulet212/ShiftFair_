@@ -1,0 +1,51 @@
+{
+  "python": "3.12.16",
+  "os": "Linux",
+  "machine": "x86_64",
+  "named": [
+    [
+      38,
+      182
+    ],
+    [
+      35,
+      175
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "oracle_matches": 256,
+  "checked_runs": 360,
+  "hard_errors": 0,
+  "replay_mismatches": 0,
+  "p95_ms": {
+    "B0": [
+      0.076435,
+      0.076555,
+      0.069685
+    ],
+    "B1": [
+      6.643323,
+      6.53481,
+      6.493358
+    ]
+  },
+  "coverage_total": 2280,
+  "covered": [
+    2260,
+    2271
+  ],
+  "wins": 10,
+  "ties": 50,
+  "losses": 0,
+  "q_on_ties": [
+    8021,
+    7979
+  ],
+  "lower_q": 15,
+  "equal_q": 35,
+  "higher_q": 0,
+  "pass": true
+}

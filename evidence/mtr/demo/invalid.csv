@@ -1,0 +1,13 @@
+fixture,expected_field,exit,export_created,message
+bad-01.json,demand.Mon.M,2,False,ERROR: demand.Mon.M: expected an integer from 0 to 16
+bad-02.json,demand.Tue.A,2,False,ERROR: demand.Tue.A: expected an integer from 0 to 16
+bad-03.json,demand.Wed.M,2,False,ERROR: demand.Wed.M: expected an integer from 0 to 16
+bad-04.json,demand.Thu.A,2,False,ERROR: demand.Thu.A: expected an integer from 0 to 16
+bad-05.json,demand.Fri.M,2,False,ERROR: demand.Fri.M: expected an integer from 0 to 16
+bad-06.json,demand.Sat.A,2,False,ERROR: demand.Sat.A: expected an integer from 0 to 16
+bad-07.json,demand.Sun,2,False,"ERROR: demand.Sun: expected [M, A]"
+bad-08.json,demand.Mon,2,False,"ERROR: demand.Mon: expected [M, A]"
+bad-09.json,availability.V01.Mon,2,False,"ERROR: availability.V01.Mon: expected M, A, B or -"
+bad-10.json,availability.V02.Thu,2,False,"ERROR: availability.V02.Thu: expected M, A, B or -"
+bad-11.json,availability.V03.Sat,2,False,"ERROR: availability.V03.Sat: expected M, A, B or -"
+bad-12.json,availability.V04.Sun,2,False,"ERROR: availability.V04.Sun: expected M, A, B or -"

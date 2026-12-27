@@ -1,0 +1,115 @@
+{
+  "status": "COMPLETE",
+  "filled": 2,
+  "gaps": 0,
+  "q": 2,
+  "spread": 0,
+  "loads": {
+    "V01": 1,
+    "V02": 1
+  },
+  "blocks": [
+    {
+      "day": 1,
+      "block": "M",
+      "need": 1,
+      "assigned": [
+        "V02"
+      ],
+      "gap": 0
+    },
+    {
+      "day": 1,
+      "block": "A",
+      "need": 1,
+      "assigned": [
+        "V01"
+      ],
+      "gap": 0
+    },
+    {
+      "day": 2,
+      "block": "M",
+      "need": 0,
+      "assigned": [],
+      "gap": 0
+    },
+    {
+      "day": 2,
+      "block": "A",
+      "need": 0,
+      "assigned": [],
+      "gap": 0
+    },
+    {
+      "day": 3,
+      "block": "M",
+      "need": 0,
+      "assigned": [],
+      "gap": 0
+    },
+    {
+      "day": 3,
+      "block": "A",
+      "need": 0,
+      "assigned": [],
+      "gap": 0
+    },
+    {
+      "day": 4,
+      "block": "M",
+      "need": 0,
+      "assigned": [],
+      "gap": 0
+    },
+    {
+      "day": 4,
+      "block": "A",
+      "need": 0,
+      "assigned": [],
+      "gap": 0
+    },
+    {
+      "day": 5,
+      "block": "M",
+      "need": 0,
+      "assigned": [],
+      "gap": 0
+    },
+    {
+      "day": 5,
+      "block": "A",
+      "need": 0,
+      "assigned": [],
+      "gap": 0
+    },
+    {
+      "day": 6,
+      "block": "M",
+      "need": 0,
+      "assigned": [],
+      "gap": 0
+    },
+    {
+      "day": 6,
+      "block": "A",
+      "need": 0,
+      "assigned": [],
+      "gap": 0
+    },
+    {
+      "day": 7,
+      "block": "M",
+      "need": 0,
+      "assigned": [],
+      "gap": 0
+    },
+    {
+      "day": 7,
+      "block": "A",
+      "need": 0,
+      "assigned": [],
+      "gap": 0
+    }
+  ]
+}

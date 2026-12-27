@@ -1,0 +1,15 @@
+day,block,need,assigned,gap
+Mon,M,3,V01 V02 V03,0
+Mon,A,2,V04 V05,0
+Tue,M,3,V01 V06 V07,0
+Tue,A,2,V02 V03,0
+Wed,M,3,V04 V05 V06,0
+Wed,A,2,V01 V07,0
+Thu,M,3,V02 V03 V04,0
+Thu,A,2,V05 V06,0
+Fri,M,4,V01 V02 V03 V07,0
+Fri,A,2,V04 V05,0
+Sat,M,4,V01 V02 V06 V07,0
+Sat,A,2,V03 V04,0
+Sun,M,4,V05 V06 V07,1
+Sun,A,2,,2

@@ -28,3 +28,20 @@ See board.md for acceptance checks, order and dependencies. Track hours
 weekly. When a week projects over 12 h, defer B05, then B03. Do not cut the
 independent checks. If a blocker survives W10, report a limited prototype.
 Critical chain: B01 -> B02 -> B04 -> B06 -> B07 -> B10 -> B11 -> B12.
+
+## MTR checkpoint at the end of week 5
+
+The post-PA2 baseline totals 60 estimated hours. B01 (6 h) and B02 (4 h)
+passed, leaving 50 h. Throughput to date is two cards this week, worth 10
+estimated hours. Sprint 1 ends in week 6, so final sprint velocity is pending.
+The weekly burndown records only the start and review snapshots.
+[Chart](../evidence/mtr/burndown.png) and [data](../evidence/mtr/burndown.csv).
+
+Using the PA2 planning rate of KZT 2,000 per estimated hour gives PV and EV
+of KZT 20,000 for week 5, SV of KZT 0 and SPI of 1.00. This measures completion
+against the checkpoint. Actual hours and expenses were not logged. AC, CV
+and CPI are unavailable. CV = EV - AC. If hours H and direct costs D become
+available, use CV = 20,000 - (2,000 × H + D) in KZT. Keep estimates separate
+from time spent. Start recording actuals in [the weekly log](actuals.csv).
+No scope cuts were made. The HTML demonstration is a review aid and earns
+no extra planned hours.

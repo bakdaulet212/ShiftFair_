@@ -1,0 +1,7 @@
+greedy SHORT  filled=1/2  gaps=1  Q=1
+monday COMPLETE  filled=2/2  gaps=0  Q=2
+full COMPLETE  filled=38/38  gaps=0  Q=182
+short SHORT  filled=35/38  gaps=3  Q=175
+invalid ERROR: demand.Mon.M: expected an integer from 0 to 16
+Oracle matches by cap {1: 256, 2: 256}
+12 invalid inputs rejected before export. All seven cap checks passed.

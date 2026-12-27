@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShiftFair · Weekly roster</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f6;color:#142e36;font:15px/1.45 "Segoe UI",Arial,sans-serif}main,header>div{max-width:1120px;margin:auto;padding:0 24px}
+header{background:#12323b;color:white}header>div,.bar,.buttons,.controls,.heading{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+header>div{height:66px;justify-content:space-between;font-size:13px;color:#cddfdf}header strong{font-size:23px;color:white;letter-spacing:-.7px;display:flex;gap:10px;align-items:center}
+header svg{width:31px;height:31px}h1,h2,p{margin:0}h1{font-size:30px;letter-spacing:-.9px}h2{font-size:18px;letter-spacing:-.3px}.heading,.bar{justify-content:space-between}
+.heading{margin:23px 0 18px}p,small,.meta{color:#526970}.meta,small{font-size:13px}button,select,input{font:inherit;color:inherit;background:white;border-radius:7px;border:1px solid #c6d3d6;padding:8px 12px;min-height:38px}button{font-weight:600;cursor:pointer;font-size:14px}button:hover{background:#e3f1ef}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #e29019}
+button.primary{color:white;background:#12675f;border-color:#12675f}button.primary:hover{background:#0b524c}.buttons{gap:8px}
+.controls,.panel,.stats{background:white;border:1px solid #d8e1e3;border-radius:12px;overflow:hidden}.controls{padding:16px 18px;align-items:end;gap:16px}
+label{display:grid;gap:4px;font-size:13px;font-weight:600}input,select{font-size:15px;font-weight:400}#preset{width:216px}#cap{width:85px}.controls button:last-child{margin-left:auto}
+.stats{display:grid;grid-template-columns:1.55fr 1fr 1fr 1.2fr;margin:14px 0}.stats>div{padding:15px 20px;border-left:1px solid #e1e9eb}.stats>div:first-child{border:0}.stats b{font-size:26px;line-height:1.3;display:block;font-variant-numeric:tabular-nums}.meter{height:5px;border-radius:4px;background:#e1e7e7;overflow:hidden;margin-top:7px}.meter i{background:#199987;display:block;height:100%}
+#state{font-size:19px;margin-top:5px}.ok{color:#116c5d}.warn{color:#9f4103}.panel{margin-bottom:14px}
+.bar{padding:15px 20px}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums;white-space:nowrap}
+th,td{border-top:1px solid #e1e9eb;padding:9px 19px}th{font-size:13px;color:#50656b;background:#f7f9fa}td:first-child{font-weight:600}td:last-child,th:last-child{text-align:right}
+.tag,.gap{display:inline-block;background:#e3f2ee;color:#18564e;border-radius:5px;padding:2px 7px;margin-right:5px;font-size:13px;font-weight:600}.gap{background:#ffead8;color:#9e4003}.issue{background:#fff9ef}
+#loads{display:flex;gap:12px;flex-wrap:wrap;padding:0 20px 17px}.load{flex:1;min-width:66px}.load span{display:flex;justify-content:space-between;font-size:13px}.notice{background:#e8f5f1;color:#155a50;border-radius:8px;padding:11px 16px;margin:12px 0;font-size:14px}.notice.bad{color:#893d08;background:#ffedd9}
+details{padding:4px 3px 22px}summary{cursor:pointer;font-weight:600}details p{margin:7px 0}button[disabled]{opacity:.45;cursor:default}footer{font-size:13px;color:#536970;padding-bottom:24px}#checks{white-space:pre-line}
+@media(max-width:700px){main,header>div{padding:0 12px}.stats{grid-template-columns:1fr 1fr}.stats>div{padding:12px}.controls{gap:10px;padding:12px}#preset{width:183px}.controls button:last-child{margin-left:0}td,th{padding:9px}.heading{margin:15px 0}h1{font-size:26px}.bar{padding:12px}header>div{font-size:12px}.tag{padding:2px 4px;margin-right:3px}.buttons{gap:6px}}
+</style></head><body>
+<header><div><strong><svg viewBox="0 0 32 32" aria-hidden="true" fill="#69dbc3"><path d="M2 5h18v6H2zm9 9h19v6H11zM2 23h21v6H2z"/></svg>ShiftFair</strong><span>Campus volunteers &nbsp; / &nbsp; Offline</span></div></header>
+<main>
+<div class="heading"><div><h1>Weekly roster</h1><p>Plan two-hour shifts with one duty per person per day.</p></div><div class="buttons"><button id="csv">Export CSV</button><button id="json" class="primary">Export JSON</button></div></div>
+<div class="controls">
+<label>Scenario<select id="preset"><option value="8">8 volunteers</option><option value="7">7 volunteers</option><option value="2">Monday example</option><option value="16">16 · Stress test</option></select></label>
+<label>Weekly cap<input id="cap" type="number" value="5" min="1" max="7" step="1"></label>
+<label>Allocation policy<select id="policy"><option value="flow">ShiftFair</option><option value="greedy">Greedy</option></select></label>
+<button id="run" class="primary">Recalculate</button><button id="reset">Reset</button>
+</div>
+<div id="note" class="notice" role="status"></div>
+<section class="stats" aria-live="polite">
+<div><small>Positions filled</small><b id="filled"></b><div class="meter"><i id="coverage"></i></div></div>
+<div><small>Open positions</small><b id="gaps"></b></div><div><small>Load score Q</small><b id="q"></b></div><div><small>Roster status</small><b id="state"></b></div>
+</section>
+<section class="panel"><div class="bar"><h2>Shift assignments</h2><div class="meta" id="context"></div></div>
+<div class="scroll"><table><thead><tr><th>Day</th><th>Morning · 10–12</th><th>Afternoon · 15–17</th><th>Filled</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<section class="panel"><div class="bar"><h2>Workload</h2><span class="meta">Duties per volunteer</span></div><div id="loads"></div></section>
+<details><summary>How to read the results</summary><p>ShiftFair fills as many places as possible. For equally full rosters it favours a smaller sum of squared loads (Q). A reverse edge allows a previous assignment to change. Greedy chooses the least busy eligible person, breaking ties by ID, and never revisits that choice.</p><p>The eight- and seven-person presets have 38 places. In the Monday example V01 can take either shift, while V02 can only work the morning. The stress test asks for 16 people per block. The daily rule caps this at 16 assignments per day.</p><p>This offline JavaScript demo uses fixed synthetic availability and demand. Run the Python notebook for JSON validation, the independent oracle and the complete regression suite.</p></details>
+<footer><button id="test">Run demo checks</button><p id="checks" role="status"></p></footer>
+</main>
+<script>
+"use strict";
+const days=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+function fixture(n,cap){
+  const pairs=Array.from({length:7},(_,d)=>n===2?(d?[0,0]:[1,1]):n===16?[16,16]:[d<4?3:4,2]);
+  const people={};
+  for(let i=1;i<=n;i++) people["V"+String(i).padStart(2,"0")]=n===2?(i===1?"B------":"M------"):"BBBBBBB";
+  return {cap,demand:pairs,availability:people};
+}
+function solve(input,policy="flow"){
+  const {cap,demand,availability}=input;
+  if(!Number.isInteger(cap)||cap<1||cap>7)throw Error("Enter a whole number from 1 to 7 for the weekly cap.");
+  const ids=Object.keys(availability).sort(), rows=[];
+  const can=(p,d,b)=>[b,"B"].includes(availability[p][d]);
+  if(policy==="greedy"){
+    const busy=Object.fromEntries(ids.map(id=>[id,0]));
+    demand.forEach((needs,d)=>{
+      const used=new Set();
+      needs.forEach((n,i)=>{
+        const b="MA"[i];
+        const options=ids.filter(p=>!used.has(p)&&busy[p]<cap&&can(p,d,b));
+        options.sort((p,q)=>busy[p]-busy[q]);
+        for(const p of options.slice(0,n)){busy[p]++;used.add(p);rows.push([d,b,p])}
+      });
+    });
+  }else{
+    const graph=new Map(), links=[];
+    function arc(u,v,size,cost=0){
+      if(!graph.has(u))graph.set(u,[]);
+      if(!graph.has(v))graph.set(v,[]);
+      const forward={to:v,size,cost}, back={to:u,size:0,cost:-cost};
+      forward.reverse=back;back.reverse=forward;
+      graph.get(u).push(forward);graph.get(v).push(back);return forward;
+    }
+    for(const p of ids){
+      for(let k=1;k<=cap;k++)arc("S",p,1,2*k-1);
+      for(let d=0;d<7;d++){
+        if(availability[p][d]==="-")continue;
+        const day=p+"."+d;arc(p,day,1);
+        for(const b of "MA")if(can(p,d,b))links.push([[d,b,p],arc(day,d+b,1)]);
+      }
+    }
+    demand.forEach((pair,d)=>pair.forEach((n,i)=>arc(d+"MA"[i],"T",n)));
+    while(true){
+      const dist=new Map([["S",0]]), parent=new Map();
+      for(let step=1;step<graph.size;step++){
+        let changed=false;
+        for(const [u,edges] of graph){
+          if(!dist.has(u))continue;
+          for(const edge of edges){
+            const next=dist.get(u)+edge.cost;
+            if(edge.size && next<(dist.get(edge.to)??Infinity)){
+              dist.set(edge.to,next);parent.set(edge.to,[u,edge]);changed=true;
+            }
+          }
+        }
+        if(!changed)break;
+      }
+      if(!parent.has("T"))break;
+      let v="T";
+      while(v!=="S"){
+        const [u,edge]=parent.get(v);edge.size--;edge.reverse.size++;v=u;
+      }
+    }
+    for(const [entry,edge] of links)if(!edge.size)rows.push(entry);
+  }
+  const loads=Object.fromEntries(ids.map(p=>[p,0])), used=new Set();
+  const blocks=demand.flatMap((a,d)=>a.map((need,i)=>({day:d+1,block:"MA"[i],need,assigned:[],gap:need})));
+  for(const [d,b,p] of rows){
+    const key=p+"."+d, slot=blocks[2*d+Number(b==="A")];
+    if(!can(p,d,b)||used.has(key)||loads[p]>=cap||!slot.gap)throw Error("Assignment failed the audit.");
+    loads[p]++;used.add(key);slot.assigned.push(p);slot.gap--;
+  }
+  for(const s of blocks)s.assigned.sort();
+  const gaps=blocks.reduce((t,b)=>t+b.gap,0), counts=Object.values(loads);
+  return {status:gaps?"SHORT":"COMPLETE",filled:rows.length,gaps,q:counts.reduce((a,k)=>a+k*k,0),spread:Math.max(...counts)-Math.min(...counts),loads,blocks};
+}
+const el=id=>document.getElementById(id);
+let current;
+function label(s){
+  const names=s.assigned.map(p=>'<span class="tag">'+p+'</span>').join("");
+  return names+(s.gap?'<span class="gap">'+s.gap+' open</span>':"")||"–";
+}
+function render(){
+  const n=Number(el("preset").value),cap=Number(el("cap").value),rule=el("policy").value;
+  el("note").className="notice";
+  try{current=solve(fixture(n,cap),rule)}
+  catch(error){
+    current=null;el("note").textContent=error.message;el("note").classList.add("bad");
+    for(const id of ["rows","loads","context","filled","gaps","q","state"])el(id).textContent="";
+    el("coverage").style.width="0%";el("csv").disabled=el("json").disabled=true;return;
+  }
+  el("csv").disabled=el("json").disabled=false;
+  const {filled,gaps,q,status,blocks,loads}=current;
+  el("filled").textContent=filled+" / "+(filled+gaps);
+  el("coverage").style.width=100*filled/(filled+gaps)+"%";
+  el("state").textContent=status;el("gaps").textContent=gaps;el("q").textContent=q;
+  el("state").className=el("gaps").className=gaps?"warn":"ok";
+  el("context").textContent=n+" volunteers · "+cap+" max per week";
+  const first=blocks.find(b=>b.gap);
+  el("note").textContent=n===2?(gaps?"Greedy chose V01 first. V02 cannot cover the afternoon. Switch to ShiftFair.":"V02 takes the morning, leaving V01 free for the afternoon. Try Greedy to compare."):
+    gaps?"First opening on "+days[first.day-1]+" "+(first.block==="M"?"morning":"afternoon")+". Review the highlighted blocks before sharing.":"All positions are covered. Each volunteer is within the weekly limit.";
+  if(gaps)el("note").classList.add("bad");
+  el("rows").innerHTML=days.map((day,d)=>{
+    const a=blocks[2*d],b=blocks[2*d+1],need=a.need+b.need,open=a.gap+b.gap;
+    if(!need)return "";
+    return '<tr class="'+(open?'issue':'')+'"><td>'+day+'</td><td>'+label(a)+'</td><td>'+label(b)+'</td><td>'+(need-open)+' / '+need+'</td></tr>';
+  }).join("");
+  el("loads").innerHTML=Object.entries(loads).map(([p,k])=>'<div class="load"><span>'+p+'<b>'+k+'</b></span><div class="meter"><i style="width:'+100*k/cap+'%"></i></div></div>').join("");
+}
+function download(kind){
+  if(!current)return;
+  const csv=["day,block,need,assigned,gap",...current.blocks.map(b=>[days[b.day-1],b.block,b.need,b.assigned.join(" "),b.gap].join(","))].join("\r\n")+"\r\n";
+  const obj=new Blob([kind==="csv"?csv:JSON.stringify(current,null,2)],{type:kind==="csv"?"text/csv":"application/json"});
+  const href=URL.createObjectURL(obj), link=document.createElement("a");
+  link.href=href;link.download=kind==="csv"?"roster.csv":"summary.json";link.click();setTimeout(()=>URL.revokeObjectURL(href),1500);
+}
+el("csv").onclick=()=>download("csv");el("json").onclick=()=>download("json");
+el("run").onclick=render;el("cap").oninput=render;el("policy").onchange=render;
+el("preset").onchange=()=>{
+  const n=Number(el("preset").value);
+  el("cap").value=n===2?1:n===16?7:5;el("policy").value="flow";render();
+};
+el("reset").onclick=()=>{el("preset").value="8";el("preset").onchange();el("checks").textContent=""};
+el("test").onclick=()=>{
+  const tests=[[8,5,"flow",38,0,182],[7,5,"flow",35,3,175],[2,1,"greedy",1,1,1],[2,1,"flow",2,0,2],[16,7,"flow",112,112,784]];
+  el("checks").textContent=tests.map(([n,cap,rule,f,g,q])=>{
+    const r=solve(fixture(n,cap),rule);
+    return (r.filled===f&&r.gaps===g&&r.q===q?"PASS":"FAIL")+" · "+n+" people, "+rule+" · "+r.filled+" filled, "+r.gaps+" open, Q = "+r.q;
+  }).join("\n");
+};
+render();
+</script></body></html>

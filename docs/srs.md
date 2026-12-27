@@ -1,4 +1,4 @@
-# Software requirements specification v1
+# Software requirements specification v1.1
 
 The coordinator must fill a week of equal-length event duties without double
 booking. Volunteers provide availability outside the program. One position is
@@ -39,3 +39,17 @@ AT-13 use columns id,Mon,Tue,Wed,Thu,Fri,Sat,Sun with the same four codes.
 AT-14 expects a 0 gain for a full roster and a clear limit warning for a
 17th person. Do not modify the baseline file. Changes require a corresponding
 test update, an affected component review and a fresh result directory.
+
+## Week 5 acceptance addendum
+
+- B01 extends AT-01. For day-specific errors, identify the demand day and
+  block or the availability ID and day. For structural errors, identify the
+  offending field. Verify 12 CLI rejections and no export. See
+  [invalid.csv](../evidence/mtr/demo/invalid.csv).
+- B02 extends AT-02, AT-03, AT-04 and AT-08. Check 16 volunteers for cap 1
+  through 7, mixed eligibility, and rejection of volunteer 17. Repeat the
+  exhaustive two-day check with cap 1 in addition to cap 2. See
+  [test_mtr.py](../tests/test_mtr.py) and [MTR checks](../evidence/mtr/scenarios.txt).
+- AT-11, AT-13 and AT-14 remain open. The four offline HTML examples are a
+  demonstration of the two policies. Python remains the reference for file
+  ingestion and validation. No project requirement was removed.
